@@ -1,0 +1,11 @@
+{
+  "name": "agent-chain-registrar",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ERC-8004 on-chain identity registration for AI agents on Base Sepolia",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0"
+  }
+}
